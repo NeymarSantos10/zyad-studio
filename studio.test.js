@@ -42,3 +42,28 @@ test('animation finie et respect du mouvement réduit', () => {
  assert.doesNotMatch(css,/\binfinite\b/);
  assert.match(css,/prefers-reduced-motion:reduce/);
 });
+
+const immersion = require('./immersive.js');
+test('whitelisted portfolio terminal commands only', () => {
+ for(const cmd of ['help','whoami','skills','projects','clear']) assert.equal(immersion.parse(' '+cmd.toUpperCase()+' '),cmd);
+ for(const cmd of ['help; ls','__proto__','constructor','',88]) assert.equal(immersion.parse(cmd),null);
+});
+test('simulation is deterministic, reaches threshold and excludes 60 seconds', () => {
+ assert.equal(immersion.snapshot('spike',0).alert,false);
+ assert.equal(immersion.snapshot('spike',3).denied,6);
+ assert.equal(immersion.snapshot('spike',3).alert,true);
+ assert.equal(immersion.snapshot('boundary',7).denied,3);
+ assert.equal(immersion.snapshot('boundary',7).time,60);
+ assert.throws(()=>immersion.snapshot('constructor',0),RangeError);
+ assert.throws(()=>immersion.snapshot('routine',8),RangeError);
+});
+test('both languages retain Trace Lab and provide one interactive element per ID', () => {
+ for(const file of ['index.html','en.html']){
+  const h=fs.readFileSync(file,'utf8');
+  for(const id of ['open-palette','palette','gold-particles','pulse-z','reseau','terminal','terminal-input','cyber-lab','sim-allow','sim-deny','laboratoire'])
+    assert.equal((h.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
+  for(const path of ['./immersive.js','./immersive.css']) assert.ok(h.includes(path));
+ }
+ const client=fs.readFileSync('immersive.js','utf8');
+ assert.doesNotMatch(client,/\b(?:fetch|XMLHttpRequest|WebSocket|eval)\s*\(|\.innerHTML\s*=/);
+});

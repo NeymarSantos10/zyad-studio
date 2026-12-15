@@ -25,3 +25,10 @@ Le workflow GitHub Actions exécute les contrôles de syntaxe et les tests, avec
 
 - [Français](https://neymarsantos10.github.io/zyad-studio/) · [English](https://neymarsantos10.github.io/zyad-studio/en.html)
 - [MCP en lecture seule : procédure non activée](MCP.md)
+
+## Immersive Edition
+
+- Monogramme réactif au pointeur, impulsion clavier/tactile et mouvement réduit respecté.
+- Réseau des trois domaines, terminal local à cinq commandes et palette `Cmd/Ctrl+K` avec bouton accessible.
+- Cyber Lab 2.0 : séries autorisées/refusées sur fixtures, lecture/pause, pas à pas et réinitialisation. Trace Lab reste indépendant.
+- Ni scan réseau, ni accès shell, ni appel distant, ni données réelles. Rejouer les tests : `node --test studio.test.js`.
