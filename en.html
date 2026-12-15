@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zyad’s engineering portfolio: defensive security, local AI and quantitative research.">
+<meta name="theme-color" content="#0a0a0c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>ZYAD / Engineering Studio</title>
+<link rel="canonical" href="https://neymarsantos10.github.io/zyad-studio/en.html">
+<link rel="alternate" hreflang="fr" href="https://neymarsantos10.github.io/zyad-studio/"><link rel="alternate" hreflang="en" href="https://neymarsantos10.github.io/zyad-studio/en.html"><link rel="alternate" hreflang="x-default" href="https://neymarsantos10.github.io/zyad-studio/">
+<meta property="og:type" content="website"><meta property="og:title" content="ZYAD / Engineering Studio"><meta property="og:url" content="https://neymarsantos10.github.io/zyad-studio/en.html"><link rel="stylesheet" href="./style.css"><script src="./studio.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap"><a href="#main" class="logo"><span aria-hidden="true">Z</span> ZYAD <small> / STUDIO</small></a><nav aria-label="Main navigation"><a href="#domaines">Fields</a><a href="#carte">Map</a><a href="#laboratoire">Lab</a><a href="https://github.com/NeymarSantos10">GitHub ↗</a><a class="lang" href="./" hreflang="fr" lang="fr" aria-label="Version française">FR</a></nav></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="titre">
+<div class="intro"><p class="eyebrow"><span class="dot"></span> ENGINEERING PORTFOLIO <span class="sep">/</span> PUBLIC</p>
+<h1 id="titre">Build.<br><em>Verify.</em><br>Document.</h1>
+<p class="lead">I’m Zyad, a cybersecurity master’s student. I explore systems defense, local AI and quantitative research with one principle: results should be reproducible.</p>
+<div class="actions"><a class="primary" href="#laboratoire">Open the lab <span aria-hidden="true">↘</span></a><a class="subtle" href="https://github.com/NeymarSantos10/zyad-studio">View source ↗</a></div></div>
+<div class="instrument" aria-hidden="true"><div class="instrument-tag">SIGNAL / 01 <span>◈</span></div><svg viewBox="0 0 430 400" width="430" height="400"><defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#fff0bf"/><stop offset="1" stop-color="#b28342"/></linearGradient><radialGradient id="aura"><stop stop-color="#d1a967" stop-opacity=".22"/><stop offset="1" stop-color="#d1a967" stop-opacity="0"/></radialGradient></defs><circle cx="215" cy="200" r="190" fill="url(#aura)"/><g fill="none" stroke="#b69660"><circle cx="215" cy="200" r="158" opacity=".35"/><circle cx="215" cy="200" r="142" stroke-dasharray="2 7" opacity=".68"/><circle cx="215" cy="200" r="111" opacity=".36"/><path d="M215 23v38m0 278v38M38 200h38m278 0h38" opacity=".6"/><path d="M215 95l91 52v106l-91 52-91-52V147Z" opacity=".55"/><path d="M160 148h109l-106 105h108" stroke="url(#metal)" stroke-width="15" stroke-linejoin="bevel"/><g class="orbit"><path d="M64 151a159 159 0 0 1 107-104" stroke="#eccc93"/><circle cx="171" cy="47" r="5" fill="#ffe9ad" stroke="none"/></g></g></svg><div class="instrument-tag">EXPLORE. TEST. VERIFY. <span>01 / 03</span></div></div>
+</section>
+<section id="domaines" class="wrap area"><p class="eyebrow">01 / FIELDS</p><h2>Three fields. One method.</h2>
+<div class="cards">
+<article class="card"><span class="num">01 <i>◇</i></span><h3>Cybersecurity</h3><p>System hardening, DNS forensics and network control verification. Distinguish signals from conclusions.</p><small>LINUX / WIRESHARK / FORENSICS</small></article>
+<article class="card"><span class="num">02 <i>◎</i></span><h3>Local AI</h3><p>Prototypes using local models and restricted agents. Separate generation from verification.</p><small>OLLAMA / PYTHON / EVALUATION</small></article>
+<article class="card"><span class="num">03 <i>▱</i></span><h3>Quantitative research</h3><p>Risk sizing, P&amp;L and simulation. Check units, fees and edge cases before comparing outcomes.</p><small>PYTHON / TESTS / SIMULATION</small></article>
+</div></section>
+<section id="carte" class="wrap area"><p class="eyebrow">01B / RESEARCH MAP</p><h2>Different fields, one standard of evidence.</h2><p>Expand each branch to see the question, the method and what the portfolio actually demonstrates.</p><div class="map">
+<details><summary><span>01</span> Defensive security</summary><div><p><strong>Question:</strong> how can a log lead to a testable hypothesis?</p><p><strong>Method:</strong> isolate a time window, check the events and document the limits.</p><a href="#laboratoire">Open Trace Lab ↘</a></div></details>
+<details><summary><span>02</span> Local AI and agents</summary><div><p><strong>Question:</strong> how can a model’s answer be checked without exposing data?</p><p><strong>Focus:</strong> local models, least privilege and deterministic tests. This portfolio does not run an agent.</p></div></details>
+<details><summary><span>03</span> Quantitative research</summary><div><p><strong>Question:</strong> what changes when cost or rounding assumptions change?</p><p><strong>Focus:</strong> numerical contracts, boundary tests and simulation. No market performance is claimed here.</p></div></details>
+</div></section>
+<section id="laboratoire" class="wrap area lab"><p class="eyebrow">02 / LOCAL DEMO</p><h2>A signal, not a conclusion.</h2><p>Choose a synthetic scenario: the lab counts authentication denials in a fixed 60-second window. It never scans a network.</p>
+<div class="panel"><div class="panel-head"><span><span class="dot"></span> TRACE LAB</span><span>SYNTHETIC DATA</span></div>
+<div class="panel-body"><div class="controls" role="group" aria-label="Scenario"><button type="button" data-case="normal" aria-pressed="true">Normal traffic</button><button type="button" data-case="burst" aria-pressed="false">Denial burst</button><button type="button" data-case="boundary" aria-pressed="false">Boundary case</button></div>
+<div class="result" aria-live="polite" aria-atomic="true"><strong id="count">1</strong><div><span>DENIALS IN THE WINDOW</span><b id="verdict">No alert</b></div></div>
+<ol id="events" class="events" aria-label="Scenario events"><li>00 s · Access allowed</li><li>18 s · Access denied</li><li>43 s · Access allowed</li></ol>
+<p id="detail" class="detail">Three or more denials warrant a human check. This is a teaching threshold.</p><noscript><p>Enable JavaScript to switch scenarios.</p></noscript>
+</div></div></section>
+<section class="wrap area closing"><p class="eyebrow">03 / METHOD</p><h2>Specify → test → explain.</h2><p>Short contracts. Reproducible tests. Documented results and limitations. Private projects, reports and real logs are not published here.</p><a class="subtle" href="https://github.com/NeymarSantos10/zyad-studio#readme">Documentation and tests ↗</a></section>
+</main><footer class="wrap foot">ZYAD / STUDIO <span>STATIC · NO ACCOUNT · NO APPLICATION TELEMETRY</span></footer>
+</body></html>

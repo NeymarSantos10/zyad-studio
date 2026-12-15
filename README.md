@@ -20,3 +20,8 @@ Trace Lab compte les refus d’authentification dans la fenêtre **[0, 60[ secon
 Les fichiers statiques utilisent une politique CSP restrictive, des ressources locales et des insertions de texte plutôt que de HTML dynamique. Pas de service tiers, pas de jeton, pas de télémétrie applicative. GitHub peut journaliser le trafic de son hébergement. Les tests vérifient des propriétés ciblées ; ils ne remplacent pas un audit de sécurité. La prévisualisation sert autant sur ordinateur que sur mobile et respecte le mode de mouvement réduit.
 
 Le workflow GitHub Actions exécute les contrôles de syntaxe et les tests, avec un jeton limité à la lecture et sans secrets requis.
+
+## Portfolio / Languages
+
+- [Français](https://neymarsantos10.github.io/zyad-studio/) · [English](https://neymarsantos10.github.io/zyad-studio/en.html)
+- [MCP en lecture seule : procédure non activée](MCP.md)
