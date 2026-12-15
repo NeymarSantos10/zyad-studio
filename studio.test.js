@@ -1,0 +1,22 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const { analyze, scenarios } = require('./studio.js');
+test('flux normal', () => assert.deepEqual(analyze(scenarios.normal),{count:1,alert:false}));
+test('pic de refus', () => assert.deepEqual(analyze(scenarios.burst),{count:4,alert:true}));
+test('borne exclue à 60 secondes', () => assert.deepEqual(analyze(scenarios.boundary),{count:2,alert:false}));
+test('seuil inclus à trois; 0 et 59 inclus', () => assert.deepEqual(analyze([[0,'deny'],[38,'deny'],[59,'deny']]),{count:3,alert:true}));
+test('flux vide et autorisations', () => {assert.deepEqual(analyze([]),{count:0,alert:false});assert.equal(analyze([[0,'allow'],[59,'allow']]).count,0);});
+test('données invalides rejetées', () => {for (const v of [null,[[-1,'deny']],[[1.5,'allow']],[['1','deny']],[[1,'unknown']],[[1,'deny',3]]]) assert.throws(()=>analyze(v),TypeError);});
+test('site statique borné : aucune ressource distante et aucune exécution HTML dynamique', () => {
+ const html = fs.readFileSync('index.html','utf8');
+ const js = fs.readFileSync('studio.js','utf8');
+ const css = fs.readFileSync('style.css','utf8');
+ assert.match(html,/Content-Security-Policy/); assert.match(html,/connect-src 'none'/);
+ assert.doesNotMatch(html,/(?:src|action)=["'](?:https?:)?\/\//i);
+ assert.doesNotMatch(css,/@import|url\(\s*["']?(?:https?:)?\/\//i);
+ assert.doesNotMatch(js,/\b(?:fetch|XMLHttpRequest|WebSocket|eval)\s*\(|\.innerHTML\s*=/);
+ assert.match(css,/prefers-reduced-motion/);
+ for (const name of ['normal','burst','boundary']) assert.ok(html.includes('data-case="'+name+'"'));
+});

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de Zyad : cybersécurité défensive, IA locale et recherche quantitative.">
+<meta name="theme-color" content="#0a0a0c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>ZYAD / Atelier d’ingénierie</title><link rel="stylesheet" href="./style.css"><script src="./studio.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="bar wrap"><a href="#main" class="logo"><span aria-hidden="true">Z</span> ZYAD <small> / STUDIO</small></a><nav aria-label="Navigation principale"><a href="#domaines">Domaines</a><a href="#laboratoire">Laboratoire</a><a href="https://github.com/NeymarSantos10">GitHub ↗</a></nav></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="titre">
+<div class="intro"><p class="eyebrow"><span class="dot"></span> PORTFOLIO D’INGÉNIERIE <span class="sep">/</span> PUBLIC</p>
+<h1 id="titre">Construire.<br><em>Vérifier.</em><br>Documenter.</h1>
+<p class="lead">Je suis Zyad, étudiant en master de cybersécurité. J’explore la défense des systèmes, l’IA locale et la recherche quantitative avec le même principe : chaque résultat doit pouvoir être reproduit.</p>
+<div class="actions"><a class="primary" href="#laboratoire">Ouvrir le laboratoire <span aria-hidden="true">↘</span></a><a class="subtle" href="https://github.com/NeymarSantos10/zyad-studio">Lire les sources ↗</a></div></div>
+<div class="instrument" aria-hidden="true"><div class="instrument-tag">SIGNAL / 01 <span>◈</span></div><svg viewBox="0 0 430 400" width="430" height="400"><defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#fff0bf"/><stop offset="1" stop-color="#b28342"/></linearGradient><radialGradient id="aura"><stop stop-color="#d1a967" stop-opacity=".22"/><stop offset="1" stop-color="#d1a967" stop-opacity="0"/></radialGradient></defs><circle cx="215" cy="200" r="190" fill="url(#aura)"/><g fill="none" stroke="#b69660"><circle cx="215" cy="200" r="158" opacity=".35"/><circle cx="215" cy="200" r="142" stroke-dasharray="2 7" opacity=".68"/><circle cx="215" cy="200" r="111" opacity=".36"/><path d="M215 23v38m0 278v38M38 200h38m278 0h38" opacity=".6"/><path d="M215 95l91 52v106l-91 52-91-52V147Z" opacity=".55"/><path d="M160 148h109l-106 105h108" stroke="url(#metal)" stroke-width="15" stroke-linejoin="bevel"/><g class="orbit"><path d="M64 151a159 159 0 0 1 107-104" stroke="#eccc93"/><circle cx="171" cy="47" r="5" fill="#ffe9ad" stroke="none"/></g></g></svg><div class="instrument-tag">EXPLORER. TESTER. PROUVER. <span>01 / 03</span></div></div>
+</section>
+<section id="domaines" class="wrap area"><p class="eyebrow">01 / DOMAINES</p><h2>Trois terrains. Une méthode.</h2>
+<div class="cards">
+<article class="card"><span class="num">01 <i>◇</i></span><h3>Cybersécurité</h3><p>Durcissement, analyse de traces DNS et validation de contrôles réseau. Distinguer les signaux des conclusions.</p><small>LINUX / WIRESHARK / FORENSICS</small></article>
+<article class="card"><span class="num">02 <i>◎</i></span><h3>IA locale</h3><p>Prototypes avec modèles locaux et agents à permissions limitées. Séparer génération et vérification.</p><small>OLLAMA / PYTHON / ÉVALUATION</small></article>
+<article class="card"><span class="num">03 <i>▱</i></span><h3>Recherche quantitative</h3><p>Calcul de risque, P&amp;L et simulation. Vérifier les unités, les frais et les cas limites avant de comparer des résultats.</p><small>PYTHON / TESTS / SIMULATION</small></article>
+</div></section>
+<section id="laboratoire" class="wrap area lab"><p class="eyebrow">02 / DÉMONSTRATION LOCALE</p><h2>Un signal, pas une conclusion.</h2><p>Choisis un scénario fictif : le laboratoire compte les refus d’authentification sur une fenêtre fixe de 60 secondes. Il ne scanne aucun réseau.</p>
+<div class="panel"><div class="panel-head"><span><span class="dot"></span> TRACE LAB</span><span>JEU DE DONNÉES FICTIF</span></div>
+<div class="panel-body"><div class="controls" role="group" aria-label="Scénario"><button type="button" data-case="normal" aria-pressed="true">Flux normal</button><button type="button" data-case="burst" aria-pressed="false">Pic de refus</button><button type="button" data-case="boundary" aria-pressed="false">Cas limite</button></div>
+<div class="result" aria-live="polite" aria-atomic="true"><strong id="count">1</strong><div><span>REFUS DANS LA FENÊTRE</span><b id="verdict">Pas d’alerte</b></div></div>
+<ol id="events" class="events" aria-label="Événements du scénario"><li>00 s · Accès autorisé</li><li>18 s · Accès refusé</li><li>43 s · Accès autorisé</li></ol>
+<p id="detail" class="detail">À partir de trois refus, une vérification humaine est recommandée. Ce seuil est pédagogique.</p><noscript><p>Active JavaScript pour changer de scénario.</p></noscript>
+</div></div></section>
+<section class="wrap area closing"><p class="eyebrow">03 / MÉTHODE</p><h2>Spécifier → tester → expliquer.</h2><p>Contrats courts. Tests reproductibles. Résultats et limites documentés. Les rapports, journaux réels et projets privés restent hors du portfolio.</p><a class="subtle" href="https://github.com/NeymarSantos10/zyad-studio#readme">Documentation et tests ↗</a></section>
+</main><footer class="wrap foot">ZYAD / STUDIO <span>STATIQUE · SANS COMPTE · SANS TÉLÉMÉTRIE APPLICATIVE</span></footer>
+</body></html>
